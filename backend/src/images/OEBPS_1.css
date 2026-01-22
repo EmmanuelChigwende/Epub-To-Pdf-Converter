@@ -1,0 +1,344 @@
+@media screen {
+    body {
+        margin-left: 10%;
+        margin-right: 10%
+        }
+    }
+.pagedjs_page_content > div {
+    margin-left: 10%;
+    margin-right: 10%
+    }
+p {
+    margin-top: 0.51em;
+    text-align: justify;
+    margin-bottom: 0.49em;
+    line-height: 1.3em;
+    text-indent: 1em
+    }
+h1, h2 {
+    text-align: center;
+    clear: both
+    }
+.x-ebookmaker h2 {
+    page-break-before: always
+    }
+.x-ebookmaker h2 {
+    page-break-after: avoid
+    }
+h1 span.t1 {
+    display: block;
+    font-size: 60%;
+    font-weight: normal;
+    line-height: 1.5em
+    }
+h1 span.t2 {
+    display: block;
+    font-size: 110%;
+    margin-top: 0.6em;
+    margin-left: 0.6em;
+    margin-bottom: 0.8em;
+    letter-spacing: 0.6em
+    }
+h1 span.t3 {
+    display: block;
+    font-size: 40%;
+    font-weight: normal;
+    letter-spacing: 0.3em;
+    word-spacing: 0.5em;
+    margin-left: 0.3em
+    }
+h1 span.t4 {
+    display: block;
+    font-size: 65%;
+    font-weight: normal;
+    letter-spacing: 0.1em;
+    word-spacing: 0.2em;
+    margin-top: 1em;
+    margin-bottom: 1em;
+    margin-left: 0.1em
+    }
+h2 span.title {
+    display: block;
+    font-size: 120%;
+    font-weight: bold;
+    letter-spacing: 0.4em;
+    padding-top: 1em
+    }
+div.halftitle {
+    text-align: center;
+    margin-top: 2em
+    }
+div.titlepage {
+    text-align: center;
+    page-break-before: always;
+    page-break-after: always;
+    margin-top: 5em
+    }
+div.tp1 {
+    display: block;
+    font-size: 100%;
+    line-height: 1.5em;
+    letter-spacing: 0.3em;
+    word-spacing: 0.5em
+    }
+div.tp2 {
+    display: block;
+    font-size: 90%;
+    line-height: 1.5em;
+    letter-spacing: 0.3em;
+    word-spacing: 0.5em
+    }
+div.tp3 {
+    display: block;
+    font-size: 120%;
+    letter-spacing: 0.2em;
+    word-spacing: 0.3em;
+    margin-top: 4em;
+    margin-bottom: 0.5em;
+    margin-left: 0.2em
+    }
+div.tp4 {
+    display: block;
+    font-size: 95%;
+    text-align: justify;
+    text-indent: -1em;
+    margin-left: 2em;
+    margin-right: 2em;
+    margin-bottom: 4em;
+    word-spacing: 0.2em
+    }
+div.tp5 {
+    display: block;
+    font-size: 80%;
+    letter-spacing: 0.5em;
+    margin-left: 0.1em;
+    margin-top: 4em;
+    margin-bottom: 1.5em
+    }
+div.tp6 {
+    display: block;
+    font-size: 60%;
+    letter-spacing: 0.1em;
+    word-spacing: 0.5em;
+    margin-bottom: 1.5em
+    }
+div.tp7 {
+    display: block;
+    font-size: 40%
+    }
+div.chapter {
+    page-break-before: always
+    }
+h2.nobreak {
+    page-break-before: avoid
+    }
+div.container {
+    text-align: center
+    }
+blockquote {
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 5%;
+    margin-right: 10%
+    }
+.ti0 {
+    text-indent: 0
+    }
+.ti-1 {
+    text-indent: -1em
+    }
+hr {
+    width: 33%;
+    margin-top: 2em;
+    margin-bottom: 2em;
+    margin-left: 33.5%;
+    margin-right: 33.5%;
+    clear: both
+    }
+hr.chap {
+    width: 65%;
+    margin-left: 17.5%;
+    margin-right: 17.5%
+    }
+.x-ebookmaker hr.chap {
+    display: none;
+    visibility: hidden
+    }
+hr.full {
+    width: 95%;
+    margin-left: 2.5%;
+    margin-right: 2.5%;
+    height: 2px;
+    background-color: black
+    }
+hr.r30a {
+    width: 30%;
+    margin-left: 35%;
+    margin-right: 35%;
+    margin-top: 4em;
+    margin-bottom: 1em
+    }
+hr.r30 {
+    width: 30%;
+    margin-left: 35%;
+    margin-right: 35%;
+    margin-top: 1em;
+    margin-bottom: 1em
+    }
+table {
+    display: inline-table;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 95%;
+    border-collapse: collapse
+    }
+table.autotable {
+    border-collapse: collapse
+    }
+table.autotable td {
+    padding: 3px 5px 3px 5px
+    }
+.tal {
+    text-align: left
+    }
+.tar {
+    text-align: right
+    }
+.tac {
+    text-align: center
+    }
+.bt {
+    border-style: solid none none none;
+    border-width: thin
+    }
+.mt1em {
+    margin-top: 1em
+    }
+.mt3em {
+    margin-top: 3em
+    }
+.mtb1em {
+    margin-top: 1em;
+    margin-bottom: 1em
+    }
+.mtb15em {
+    margin-top: 1.5em;
+    margin-bottom: 1.5em
+    }
+.fs70 {
+    font-size: 70%
+    }
+.fs80 {
+    font-size: 80%
+    }
+.fs95 {
+    font-size: 95%
+    }
+.fs120 {
+    font-size: 120%
+    }
+.fs180 {
+    font-size: 180%
+    }
+.smcap {
+    font-variant: small-caps
+    }
+.lowercase {
+    text-transform: lowercase
+    }
+.fb {
+    font-weight: bold
+    }
+.gesperrt {
+    letter-spacing: 0.2em;
+    margin-right: -0.2em
+    }
+em.gesperrt {
+    font-style: normal
+    }
+.x-ebookmaker em.gesperrt {
+    margin-left: 0;
+    margin-right: 0
+    }
+.ls03em {
+    letter-spacing: 0.3em
+    }
+.ls04em {
+    letter-spacing: 0.4em
+    }
+.ws03em {
+    word-spacing: 0.3em
+    }
+sup {
+    vertical-align: baseline;
+    font-size: 80%
+    }
+.x-ebookmaker sup {
+    font-size: 75%;
+    vertical-align: top;
+    line-height: 0.8
+    }
+p.dropcap {
+    text-indent: 0
+    }
+p.dropcap:first-letter {
+    float: left;
+    margin: 0.16em 0.1em 0 0;
+    padding: 0;
+    line-height: 0.7em;
+    font-size: 250%
+    }
+.pagenum {
+    font-size: 11px;
+    font-weight: normal;
+    font-style: normal;
+    font-variant: normal;
+    text-align: right;
+    text-indent: 0;
+    color: #585858
+    }
+span[title].pagenum:after {
+    content: attr(title)
+    }
+a:link {
+    color: black;
+    text-decoration: underline
+    }
+a:link:hover {
+    background: aqua
+    }
+.footnotes {
+    margin-top: 4em;
+    border: dashed 1px;
+    padding-bottom: 2em
+    }
+.footnote p {
+    margin-left: 10%;
+    margin-right: 10%;
+    font-size: 0.9em;
+    text-indent: 0
+    }
+.footnote .label {
+    text-align: right;
+    font-size: 0.9em
+    }
+.label:hover {
+    background: aqua
+    }
+.fnanchor {
+    vertical-align: baseline;
+    margin-left: 0.05em;
+    font-size: 0.8em;
+    font-weight: normal;
+    font-style: normal;
+    white-space: nowrap;
+    text-decoration: none
+    }
+.transnote {
+    background-color: #F2F2F2;
+    color: black;
+    font-size: smaller;
+    padding: 0.5em;
+    margin-bottom: 5em;
+    font-family: sans-serif, serif
+    }
