@@ -5,6 +5,7 @@ import { useState } from 'react'
 const Convert = () => {
 
   const [uploaded,setUploaded] = useState(null)
+  const [loading,setLoading] = useState(true)
   const [book,setBook] = useState(null)
  
   function Upload(e){
@@ -22,6 +23,7 @@ const Convert = () => {
         (res)=>{
           console.log(res.data)
           setBook(res.data)
+          setLoading(false)
         }
       )
     }
@@ -41,13 +43,23 @@ const Convert = () => {
         </button>
       </div>
       <div>
-        <p>
-          Book Title: 
-        </p>
+        {
+          loading ? (<></>) : (<div>
+            <p>
+          Book Title: {book.title}
+            </p>
+          </div>)
+        }
         <div>
-          <button>
-            Download Pdf
-          </button>
+          {
+            loading ? (<></>) : (
+              <div>
+                <button>
+                  download
+                </button>
+              </div>
+            )
+          }
         </div>
       </div>
     </div>
