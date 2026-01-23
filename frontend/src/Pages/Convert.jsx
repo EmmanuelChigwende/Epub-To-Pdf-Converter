@@ -5,6 +5,7 @@ import { useState } from 'react'
 const Convert = () => {
 
   const [uploaded,setUploaded] = useState(null)
+  const [book,setBook] = useState(null)
  
   function Upload(e){
    setUploaded(e.target.files[0])
@@ -20,6 +21,7 @@ const Convert = () => {
       }).then(
         (res)=>{
           console.log(res.data)
+          setBook(res.data)
         }
       )
     }
@@ -37,6 +39,16 @@ const Convert = () => {
         <button onClick={sendToBack}>
           submit
         </button>
+      </div>
+      <div>
+        <p>
+          Book Title: {book.title}
+        </p>
+        <div>
+          <button>
+            Download Pdf
+          </button>
+        </div>
       </div>
     </div>
   )
