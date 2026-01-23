@@ -42,7 +42,7 @@ const Convert = () => {
       </div>
       <div>
         <p>
-          Book Title: {book.title}
+          Book Title: 
         </p>
         <div>
           <button>
