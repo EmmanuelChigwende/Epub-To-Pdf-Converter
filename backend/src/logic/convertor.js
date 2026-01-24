@@ -27,8 +27,9 @@ async function Convert(req,res) {
                     const page = pdfCompiler.addPage()
                 }
                 
-                res.setHeader('Content-Type','application/pdf')
+
                 const compiledPDF = await pdfCompiler.save()
+                res.setHeader('Content-Type','application/pdf')
                 res.send(compiledPDF)
                 console.log("yeah im done you can download this now")
               } 

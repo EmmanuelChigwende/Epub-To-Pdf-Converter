@@ -3,7 +3,7 @@ import Convert from './Pages/Convert'
 
 const App = () => {
   return (
-    <div>
+    <div className='h-[100vh] w-[100vw] bg-slate-600'>
       <Convert/>
     </div>
   )

@@ -22,7 +22,9 @@ const Convert = () => {
       }).then(
         (res)=>{
           console.log(res.data)
-          setBook(res.data)
+          const blob = new Blob([res.data],{type: 'application/epub+zip'})
+          const url = URL.createObjectURL(blob)
+          setBook(url)
           setLoading(false)
         }
       )
@@ -46,7 +48,7 @@ const Convert = () => {
         {
           loading ? (<></>) : (<div>
             <p>
-          Book Title: {book.title}
+          Book Title: 
             </p>
           </div>)
         }
@@ -54,7 +56,7 @@ const Convert = () => {
           {
             loading ? (<></>) : (
               <div>
-                <button>
+                <button href={book} download='test.pdf' >
                   download
                 </button>
               </div>
