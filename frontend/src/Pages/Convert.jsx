@@ -2,15 +2,23 @@ import React from 'react'
 import axios from 'axios'
 import { useState } from 'react'
 import toast from 'react-hot-toast'
+import GitHubLogo from '../assets/Github.png'
+import {useNavigate} from 'react-router-dom'
+
 
 const Convert = () => {
 
   const [uploaded,setUploaded] = useState(null)
   const [loading,setLoading] = useState(true)
   const [book,setBook] = useState(null)
+  const navigate = useNavigate()
  
   function Upload(e){
    setUploaded(e.target.files[0])
+  }
+  function Redirect(e){
+    toast.success("taking you there")
+    window.location.href='https://github.com/EmmanuelChigwende'
   }
 
   async function sendToBack() {
@@ -45,7 +53,7 @@ const Convert = () => {
   }
 
   return (
-    <div className='bg-white h-[450px] w-[500px] rounded-[20px] p-4 shadow-lg'>
+    <div className='relative bg-white h-[450px] w-[500px] rounded-[20px] p-4 shadow-lg'>
       <h1 className='text-[2rem] mb-[10px] text-center font-bold'>
         Convert Epub Files to Pdf
       </h1>
@@ -92,6 +100,17 @@ const Convert = () => {
           </span>
           Any uploaded files are not stored or redistributed
       </p>
+
+      <div onClick={Redirect} className='cursor-pointer absolute top-[100%] h-[80px] mt-[10px] justify-self-center bg-white w-[300px] rounded-[10px] shadow-lg p-1'>
+        <div className='flex text-center gap-1 items-center'>
+          <div className='p-2'>
+            <img src={GitHubLogo} className='h-[50px] ' alt="" />
+          </div>
+          <p className='text-[1.5rem] font-bold'>
+          Visit my Github
+          </p>
+        </div>
+      </div>
     </div>
   )
 }
