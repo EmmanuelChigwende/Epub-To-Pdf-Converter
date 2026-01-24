@@ -45,7 +45,7 @@ const Convert = () => {
   }
 
   return (
-    <div className='bg-white h-[450px] w-[500px] rounded-[20px] p-4'>
+    <div className='bg-white h-[450px] w-[500px] rounded-[20px] p-4 shadow-lg'>
       <h1 className='text-[2rem] mb-[10px] text-center font-bold'>
         Convert Epub Files to Pdf
       </h1>
@@ -59,8 +59,8 @@ const Convert = () => {
         <input type="file" name="" id="" accept='.epub' onChange={Upload} />
       </div>
       <div className='pl-4'>
-        <button className=' w-full bg-[#007FFF] text-white text-[1.5rem] p-1 rounded-[10px]' onClick={sendToBack}>
-          Submit
+        <button className='hover:shadow-lg  w-full bg-[#007FFF] text-white text-[1.5rem] p-1 rounded-[10px]' onClick={sendToBack}>
+          Convert
         </button>
       </div>
 
@@ -78,8 +78,8 @@ const Convert = () => {
           {
             loading ? (<></>) : (
               <div className='pl-4'>
-                <button className=' w-full bg-[#00FF40] text-[1.5rem] p-1 mt-[10px] rounded-[10px] text-white'   href={book} download='test.pdf' >
-                  download
+                <button className=' hover:shadow-lg  w-full bg-[#00FF40] text-[1.5rem] p-1 mt-[10px] rounded-[10px] text-white'   href={book} download='test.pdf' >
+                  Download
                 </button>
               </div>
             )
