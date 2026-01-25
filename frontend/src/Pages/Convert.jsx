@@ -29,11 +29,12 @@ const Convert = () => {
 
           try{
             await axios.post('http://localhost:1200/epub', formdata,{
-              headers:{'Content-Type': 'multipart/form-data'}
+              headers:{'Content-Type': 'multipart/form-data'},
+              responseType: 'blob'
             }).then(
               (res)=>{
                 console.log(res.data)
-                const blob = new Blob([res.data],{type: 'application/epub+zip'})
+                const blob = new Blob([res.data],{type: 'application/pdf'})
                 const url = URL.createObjectURL(blob)
                 setBook(url)
                 setLoading(false)
