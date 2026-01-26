@@ -23,8 +23,15 @@ async function Convert(req,res) {
                 const pdfCompiler =  await PDFDocument.create()
                
 
-                for(let chapter = 0; chapter <= chapters.lenght-1; chapter++){
+                for(let chapter = 0; chapter < chapters.length-1; chapter++){
                     const page = pdfCompiler.addPage()
+                    const {content} = chapters[chapter]
+
+                    page.drawText(content),{
+                        x:50,
+                        y:750,
+                        
+                    }
                 }
                 
 
